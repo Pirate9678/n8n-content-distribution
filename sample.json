@@ -1,0 +1,32 @@
+{
+  "records": [
+    {
+      "id": "V-01",
+      "title": "Lightning and thunder",
+      "file": "clip.mp4",
+      "channel": "youtube",
+      "approved": true
+    },
+    {
+      "id": "V-02",
+      "title": "Behind the scenes",
+      "file": "bts.mp4",
+      "channel": "instagram",
+      "approved": true
+    },
+    {
+      "id": "V-03",
+      "title": "Draft",
+      "file": "draft.mp4",
+      "channel": "youtube",
+      "approved": false
+    },
+    {
+      "id": "V-04",
+      "title": "Missing clip",
+      "file": "notes.txt",
+      "channel": "instagram",
+      "approved": true
+    }
+  ]
+}
