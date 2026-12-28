@@ -2,6 +2,12 @@
 
 Check approval, video title, MP4 extension and channel, then prepare a caption and route to a YouTube or Instagram queue. Review failures keep the source media. The output is a publishing plan. No social media account is contacted.
 
+## Contents
+
+- [Run in n8n](#run-in-n8n)
+- [Run via HTTP](#run-via-http)
+- [Check the code](#check-the-code)
+
 ## Run in n8n
 
 1. Import **workflow.json** into a new n8n workflow.
