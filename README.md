@@ -14,6 +14,8 @@ Check approval, video title, MP4 extension and channel, then prepare a caption a
 2. Click **Execute workflow**. The manual trigger loads synthetic records. No credentials are needed.
 3. Open **Queue** to see the results. To try other inputs, edit **Sample payload** and run again.
 
+With the included sample, expect two records accepted for publishing and two held for review, in that order.
+
 Manual Trigger → Sample payload → Normalize → Validate → Caption → Queue
 
 ## Run via HTTP
